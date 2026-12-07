@@ -1,0 +1,67 @@
+/* Colores de MR PIERRE sobre Bootstrap 5 */
+:root {
+    --mp-oscuro: #1f2433;
+    --mp-oscuro-2: #2a3045;
+    --mp-naranja: #e2531b;
+    --mp-naranja-2: #ff7a2f;
+    --bs-primary: #e2531b;
+    --bs-primary-rgb: 226, 83, 27;
+    --bs-link-color: #e2531b;
+}
+body { font-family: 'Segoe UI', Roboto, Arial, sans-serif; background: #f3f4f7; }
+.btn-primary { --bs-btn-bg: var(--mp-naranja); --bs-btn-border-color: var(--mp-naranja); --bs-btn-hover-bg: #c94713; --bs-btn-hover-border-color: #c94713; --bs-btn-active-bg: #b43f10; }
+.btn-outline-primary { --bs-btn-color: var(--mp-naranja); --bs-btn-border-color: var(--mp-naranja); --bs-btn-hover-bg: var(--mp-naranja); --bs-btn-hover-border-color: var(--mp-naranja); }
+.form-control:focus, .form-select:focus { border-color: var(--mp-naranja); box-shadow: 0 0 0 .2rem rgba(226, 83, 27, .2); }
+.form-check-input:checked { background-color: var(--mp-naranja); border-color: var(--mp-naranja); }
+
+/* Menú lateral */
+.lateral { --bs-offcanvas-bg: var(--mp-oscuro); --bs-offcanvas-width: 250px; background-color: var(--mp-oscuro) !important; color: #cfd3dc; width: 250px; }
+@media (min-width: 992px) {
+    .lateral { position: fixed; top: 0; bottom: 0; left: 0; z-index: 1030; }
+    .principal { margin-left: 250px; }
+}
+.lateral .marca { font-size: 22px; font-weight: 800; color: #fff; line-height: 1.1; }
+.lateral .marca small { display: block; font-size: 11px; letter-spacing: 3px; color: var(--mp-naranja-2); font-weight: 500; }
+.lateral .nav-link { color: #cfd3dc; border-radius: 8px; }
+.lateral .nav-link:hover { background: var(--mp-oscuro-2); color: #fff; }
+.lateral .nav-link.active { background: var(--mp-oscuro-2); color: #fff; font-weight: 600; box-shadow: inset 3px 0 0 var(--mp-naranja); }
+.avatar { width: 40px; height: 40px; border-radius: 50%; background: var(--mp-naranja); color: #fff; font-weight: 700; display: grid; place-items: center; }
+.barra { height: 64px; }
+
+/* Tarjetas del panel */
+.kpi { border: 0; border-radius: 12px; color: #fff; }
+.kpi .valor { font-size: 1.9rem; font-weight: 700; }
+.kpi.naranja { background: linear-gradient(90deg, var(--mp-naranja), var(--mp-naranja-2)); }
+.kpi.verde { background: linear-gradient(90deg, #2f9e5b, #4cbb7f); }
+.kpi.azul { background: linear-gradient(90deg, #3f63e0, #5b7cf0); }
+.kpi.morado { background: linear-gradient(90deg, #7b4ad9, #9a6cf0); }
+.card { border-radius: 12px; }
+
+/* Tablas */
+.table thead th { background: var(--mp-oscuro); color: #fff; font-weight: 600; font-size: .85rem; white-space: nowrap; }
+.table td { vertical-align: middle; }
+.table td:not(.desc) { white-space: nowrap; }
+.table .desc { color: #6b7280; font-size: .85rem; white-space: normal; min-width: 200px; }
+.mini-img { width: 42px; height: 42px; border-radius: 8px; object-fit: cover; display: grid; place-items: center; background: linear-gradient(135deg, var(--mp-naranja), var(--mp-naranja-2)); color: #fff; font-weight: 700; }
+.ficha .mini-img { width: 100%; height: 110px; font-size: 40px; }
+
+/* Gráfico de barras */
+.grafico { height: 240px; display: flex; align-items: flex-end; gap: 12px; padding-top: 22px; }
+.barra-g { flex: 1; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; min-width: 0; }
+.barra-g div { width: 100%; max-width: 70px; background: linear-gradient(var(--mp-naranja-2), var(--mp-naranja)); border-radius: 6px 6px 0 0; min-height: 2px; }
+.barra-g .valor { font-size: 11px; color: #6b7280; margin-bottom: 4px; }
+.barra-g .etq { font-size: 12px; color: #6b7280; margin-top: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.grafico.denso { gap: 4px; }
+.grafico.denso .valor { font-size: 9px; }
+.grafico.denso .etq { font-size: 10px; }
+
+/* Ventas */
+.lista-opciones { max-height: 300px; overflow: auto; }
+.lista-opciones .list-group-item.active { background: #fff3ec; color: #222; border-color: var(--mp-naranja); }
+.total-venta { font-size: 1.4rem; }
+
+/* Login */
+.fondo-login { min-height: 100vh; background: linear-gradient(135deg, #1f2433 0%, #2a2f44 55%, #3a2a24 100%); }
+.logo-p { width: 64px; height: 64px; border-radius: 50%; background: linear-gradient(135deg, var(--mp-naranja), #ff8a3d); color: #fff; font-size: 30px; font-weight: 700; display: grid; place-items: center; }
+.marca-login { color: var(--mp-naranja); letter-spacing: 4px; font-size: 13px; }
+@media (min-width: 992px) { .lateral .offcanvas-header { display: flex !important; } }

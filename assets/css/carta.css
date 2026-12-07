@@ -1,0 +1,8 @@
+.carta { background: #fff8f3; padding-top: 56px; }
+.portada-nav { background: rgba(31, 36, 51, .95); }
+.portada { min-height: 420px; background: linear-gradient(120deg, rgba(31,36,51,.95), rgba(58,42,36,.85)), repeating-linear-gradient(45deg, #2a2f44 0 20px, #262b3e 20px 40px); }
+.categoria-titulo { color: var(--mp-naranja); border-bottom: 2px solid #ffd9c4; padding-bottom: 6px; }
+.plato .foto { height: 140px; border-radius: 10px; background: linear-gradient(135deg, #e2531b, #ffb37a); color: #fff; font-size: 54px; font-weight: 800; display: grid; place-items: center; }
+.plato img.foto { width: 100%; object-fit: cover; }
+.plato.agotado { opacity: .65; }
+.pie { background: #1f2433; }

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel Principal | MR PIERRE PREMIUM</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23e2531b'/%3E%3Ctext x='16' y='22' font-size='18' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'%3EP%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="assets/css/estilos.css">
+</head>
+<body data-modulo="panel">
+    <aside class="offcanvas-lg offcanvas-start lateral" tabindex="-1" id="lateral"></aside>
+    <div class="principal">
+        <header class="barra d-flex align-items-center px-4 bg-white border-bottom sticky-top" id="barra"></header>
+        <main class="container-fluid p-4">
+            <div class="row g-3 mb-3">
+                <div class="col-sm-6 col-xl-3"><div class="card kpi naranja"><div class="card-body"><div><i class="bi bi-cash-coin me-1"></i>Ventas de hoy</div><div class="valor" id="kVentas">S/ 0.00</div></div></div></div>
+                <div class="col-sm-6 col-xl-3"><div class="card kpi verde"><div class="card-body"><div><i class="bi bi-receipt me-1"></i>Pedidos de hoy</div><div class="valor" id="kPedidos">0</div></div></div></div>
+                <div class="col-sm-6 col-xl-3"><div class="card kpi azul"><div class="card-body"><div><i class="bi bi-exclamation-circle me-1"></i>Productos agotados</div><div class="valor" id="kAgotados">0</div></div></div></div>
+                <div class="col-sm-6 col-xl-3"><div class="card kpi morado"><div class="card-body"><div><i class="bi bi-people me-1"></i>Clientes registrados</div><div class="valor" id="kClientes">0</div></div></div></div>
+            </div>
+            <div class="row g-3">
+                <div class="col-lg-7"><div class="card h-100"><div class="card-body">
+                    <h2 class="h6">Ventas de la semana</h2><div class="grafico" id="grafSemana"></div>
+                </div></div></div>
+                <div class="col-lg-5"><div class="card h-100"><div class="card-body">
+                    <h2 class="h6">Productos más vendidos</h2><ol class="list-group list-group-numbered mb-3" id="ranking"></ol>
+                    <h2 class="h6">Productos agotados</h2><div class="d-flex flex-wrap gap-2" id="listaAgotados"></div>
+                </div></div></div>
+            </div>
+        </main>
+    </div>
+    <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/datos-iniciales.js"></script>
+    <script src="assets/js/datos.js"></script>
+    <script src="assets/js/sesion.js"></script>
+    <script src="assets/js/util.js"></script>
+    <script src="assets/js/plantilla.js"></script>
+    <script src="assets/js/panel.js"></script>
+</body>
+</html>

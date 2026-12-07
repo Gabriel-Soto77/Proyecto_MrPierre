@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar sesión | MR PIERRE PREMIUM</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23e2531b'/%3E%3Ctext x='16' y='22' font-size='18' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'%3EP%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="assets/css/estilos.css">
+</head>
+<body class="fondo-login d-flex align-items-center justify-content-center p-3">
+    <form class="card shadow-lg border-0 p-4 p-md-5 needs-validation" id="formLogin" style="width:100%;max-width:420px" novalidate>
+        <div class="logo-p mx-auto mb-2">P</div>
+        <h1 class="h2 text-center fw-bold mb-0">MR PIERRE</h1>
+        <p class="text-center marca-login mb-2">PREMIUM</p>
+        <p class="text-center text-secondary mb-4">Inicia sesión para continuar</p>
+        <div class="mb-3">
+            <label for="usuario" class="form-label fw-semibold">Usuario</label>
+            <div class="input-group"><span class="input-group-text"><i class="bi bi-person"></i></span>
+                <input type="text" class="form-control form-control-lg" id="usuario" placeholder="Ingrese su usuario" required autocomplete="off"></div>
+        </div>
+        <div class="mb-4">
+            <label for="contrasena" class="form-label fw-semibold">Contraseña</label>
+            <div class="input-group"><span class="input-group-text"><i class="bi bi-lock"></i></span>
+                <input type="password" class="form-control form-control-lg" id="contrasena" placeholder="Ingrese su contraseña" required></div>
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg w-100 fw-bold">Ingresar</button>
+        <div class="alert alert-danger mt-3 mb-0 d-none" id="error"></div>
+        <p class="text-center text-secondary small mt-4 mb-0">MR PIERRE PREMIUM S.A.C. · Acceso solo para personal autorizado</p>
+    </form>
+    <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/datos-iniciales.js"></script>
+    <script src="assets/js/datos.js"></script>
+    <script src="assets/js/sesion.js"></script>
+    <script src="assets/js/util.js"></script>
+    <script src="assets/js/login.js"></script>
+</body>
+</html>

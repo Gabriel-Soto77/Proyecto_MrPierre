@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Empleados | MR PIERRE PREMIUM</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23e2531b'/%3E%3Ctext x='16' y='22' font-size='18' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'%3EP%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="assets/css/estilos.css">
+</head>
+<body data-modulo="empleados">
+    <aside class="offcanvas-lg offcanvas-start lateral" tabindex="-1" id="lateral"></aside>
+    <div class="principal">
+        <header class="barra d-flex align-items-center px-4 bg-white border-bottom sticky-top" id="barra"></header>
+        <main class="container-fluid p-4">
+            <div class="card"><div class="card-body">
+            <div class="d-flex flex-wrap gap-2 align-items-center mb-3">
+                <h2 class="h6 mb-0 me-auto">Empleados registrados</h2>
+                <div class="input-group" style="max-width:300px"><span class="input-group-text"><i class="bi bi-search"></i></span>
+                    <input type="search" class="form-control" id="buscar" placeholder="Buscar por nombre, DNI o usuario..."></div>
+                <select class="form-select" id="fCargo" style="max-width:190px"><option value="">Todos los cargos</option></select>
+                <button class="btn btn-success" data-exportar="excel"><i class="bi bi-file-earmark-excel me-1"></i>Excel</button>
+                <button class="btn btn-danger" data-exportar="pdf"><i class="bi bi-file-earmark-pdf me-1"></i>PDF</button>
+                <button class="btn btn-primary" id="btnNuevo"><i class="bi bi-plus-lg me-1"></i>Registrar</button>
+            </div>
+            <div class="table-responsive">
+                <table class="table table-hover align-middle mb-0" id="tabla">
+                    <thead><tr><th>N°</th><th>Nombres y apellidos</th><th>DNI</th><th>Cargo</th><th>Teléfono</th><th>Ingreso</th><th>Usuario</th><th class="acciones">Acciones</th></tr></thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+            </div></div>
+    <div class="modal fade" id="modal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <form class="modal-content needs-validation" id="form" novalidate>
+                <div class="modal-header text-bg-dark"><h5 class="modal-title" id="modalTitulo">Registrar empleado</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button></div>
+                <div class="modal-body"><div class="row g-3">
+                    <input type="hidden" name="id_empleado">
+                    <div class="col-md-6"><label class="form-label fw-semibold">Nombres *</label><input type="text" class="form-control" name="nombres" required ><div class="invalid-feedback">Campo obligatorio</div></div>
+                    <div class="col-md-6"><label class="form-label fw-semibold">Apellidos *</label><input type="text" class="form-control" name="apellidos" required ><div class="invalid-feedback">Campo obligatorio</div></div>
+                    <div class="col-md-6"><label class="form-label fw-semibold">DNI *</label><input type="text" class="form-control" name="dni" required maxlength="8" pattern="\d{8}"><div class="invalid-feedback">El DNI debe tener 8 dígitos</div></div>
+                    <div class="col-md-6"><label class="form-label fw-semibold">Cargo (rol) *</label><select class="form-select" name="id_rol" required></select><div class="invalid-feedback">Campo obligatorio</div></div>
+                    <div class="col-md-6"><label class="form-label fw-semibold">Teléfono</label><input type="text" class="form-control" name="telefono" maxlength="15"></div>
+                    <div class="col-md-6"><label class="form-label fw-semibold">Fecha de ingreso *</label><input type="date" class="form-control" name="fecha_ingreso" required ><div class="invalid-feedback">Campo obligatorio</div></div>
+                    <div class="col-md-6"><label class="form-label fw-semibold">Usuario *</label><input type="text" class="form-control" name="usuario" required ><div class="invalid-feedback">Campo obligatorio</div></div>
+                    <div class="col-md-6"><label class="form-label fw-semibold">Contraseña <small class="text-secondary fw-normal" id="ayudaClave">*</small></label><input type="password" class="form-control" name="contrasena" minlength="6"><div class="invalid-feedback">Mínimo 6 caracteres</div></div>
+                </div></div>
+                <div class="modal-footer"><button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                    <button type="submit" class="btn btn-primary" id="btnGuardar">Agregar empleado</button></div>
+            </form>
+        </div>
+    </div>
+        </main>
+    </div>
+    <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/datos-iniciales.js"></script>
+    <script src="assets/js/datos.js"></script>
+    <script src="assets/js/sesion.js"></script>
+    <script src="assets/js/util.js"></script>
+    <script src="assets/js/plantilla.js"></script>
+    <script src="assets/js/empleados.js"></script>
+</body>
+</html>
